@@ -186,7 +186,12 @@ jobs:
         continue-on-error: true
         timeout-minutes: 45
         working-directory: app
-        run: npm run update-products -- --out ../prices/products
+        # --skip-local-only: Germat, Accesaniga and Ángel Álvarez answer HTTP
+        # 403 to GitHub-hosted runners (every run 2026-11-18..27) but read
+        # fine from a home connection. Their lists are refreshed from a Mac
+        # with `npm run update-products:local` and committed by hand; here
+        # they are left alone (see LOCAL_ONLY_STORES in the app's stores.ts).
+        run: npm run update-products -- --out ../prices/products --skip-local-only
 
       - name: Warn about product lists
         if: steps.products.outcome == 'failure'
