@@ -3,15 +3,15 @@
     "sourceName": "Accesaniga",
     "name": "Accesaniga",
     "city": "Rosario",
-    "count": 7549,
-    "fetchedAt": "2026-12-01T13:27:06Z"
+    "count": 7550,
+    "fetchedAt": "2026-12-01T13:49:36Z"
   },
   {
     "sourceName": "AngelAlvarez",
     "name": "Ángel M. Álvarez",
     "city": "Rosario",
     "count": 330,
-    "fetchedAt": "2026-12-01T13:25:26Z"
+    "fetchedAt": "2026-12-01T13:47:42Z"
   },
   {
     "sourceName": "ArematPuerto",
@@ -60,7 +60,7 @@
     "name": "Germat",
     "city": "Santa Fe",
     "count": 355,
-    "fetchedAt": "2026-12-01T13:25:35Z"
+    "fetchedAt": "2026-12-01T13:47:53Z"
   },
   {
     "sourceName": "IngenieriaBoggio",
