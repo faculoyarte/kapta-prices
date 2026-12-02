@@ -1,6 +1,6 @@
 {
   "store": {"sourceName":"ElEmporio","name":"El Emporio","city":"Santa Fe","url":"https://tienda.elemporiosrl.com.ar","platform":"tiendanube","pricesIncludeIva":true},
-  "fetchedAt": "2026-12-02T13:29:45Z",
+  "fetchedAt": "2026-12-02T18:24:31Z",
   "items": [
     {"id":"100889978","name":"LADRILLO COMÚN","price":365,"url":"https://tienda.elemporiosrl.com.ar/productos/ladrillo-comun/","category":["TRADICIONAL","LADRILLOS"],"inStock":true,"pack":null,"unitPrice":null},
     {"id":"100963271","name":"MEMBRANA MEGAFLEX ALUMINIO MGX 40 KG","price":82351.22,"url":"https://tienda.elemporiosrl.com.ar/productos/membrana-megaflex-aluminio-mgx-40-kg/","category":["IMPERMEABILIZACIÓN"],"inStock":true,"pack":{"quantity":40,"unit":"kg"},"unitPrice":{"value":2058.78,"per":"kg"}},

@@ -1,6 +1,6 @@
 {
   "store": {"sourceName":"SantaFeMateriales","name":"Santa Fe Materiales","city":"Santa Fe","url":"https://tienda.santafemateriales.com.ar","platform":"tiendanube","pricesIncludeIva":true},
-  "fetchedAt": "2026-12-02T13:42:59Z",
+  "fetchedAt": "2026-12-02T18:37:54Z",
   "items": [
     {"id":"181800387","name":"CAL VIVA MOLIDA ANDINA X 25 Kgs","price":11537.29,"url":"https://tienda.santafemateriales.com.ar/productos/cal-viva-molida-andina-x-25-kgs/","category":["MATERIALES DE OBRA GRUESA","CEMENTOS Y CALES"],"brand":"FGH","inStock":true,"pack":{"quantity":25,"unit":"kg"},"unitPrice":{"value":461.49,"per":"kg"}},
     {"id":"181800389","name":"CAL HIDRATADA CACIQUE MAX L.N X 25 KGS","price":8832.9,"url":"https://tienda.santafemateriales.com.ar/productos/cal-hidratada-cacique-max-l-n-x-25-kgs/","category":["MATERIALES DE OBRA GRUESA","CEMENTOS Y CALES"],"brand":"LOMA NEGRA","inStock":true,"pack":{"quantity":25,"unit":"kg"},"unitPrice":{"value":353.32,"per":"kg"}},

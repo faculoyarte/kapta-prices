@@ -1,6 +1,6 @@
 {
   "store": {"sourceName":"SerraOnline","name":"Serra Online","city":"Rosario","url":"https://www.serraonline.com.ar","platform":"serra-api","pricesIncludeIva":true},
-  "fetchedAt": "2026-12-02T13:20:10Z",
+  "fetchedAt": "2026-12-02T18:15:42Z",
   "items": [
     {"id":"AD00009","name":"ADHESIVO SELLA P/TUBOS GEN ROD","price":9877.57,"url":"https://www.serraonline.com.ar/p/10199","category":["ADHESIVOS","ADHESIVOS"],"brand":"GEN ROD","inStock":true,"pack":null,"unitPrice":null},
     {"id":"AD00060","name":"LUBRICANTE WD-40 155 G AEROSOL SECHI","price":8909.59,"url":"https://www.serraonline.com.ar/p/15433","category":["ADHESIVOS","LUBRICANTES"],"brand":"SECHI","inStock":true,"pack":null,"unitPrice":null},
