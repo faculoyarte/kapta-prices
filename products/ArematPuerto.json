@@ -1,6 +1,6 @@
 {
   "store": {"sourceName":"ArematPuerto","name":"Aremat Puerto","city":"Santa Fe","url":"https://arematpuerto.com.ar","platform":"woocommerce","pricesIncludeIva":true},
-  "fetchedAt": "2026-12-04T18:50:36Z",
+  "fetchedAt": "2026-12-09T07:39:41Z",
   "items": [
     {"id":"10000","name":"Placa de yeso Novoplack STD 9,5mmx1,20mtx2,40mt","price":12866.63,"url":"https://arematpuerto.com.ar/producto/placa-de-yeso-novoplack-std-95mmx120mtx240mt/","category":["Placas"],"inStock":true,"pack":{"quantity":2.4,"unit":"m"},"unitPrice":{"value":5361.1,"per":"m"}},
     {"id":"10001","name":"Placa de yeso Placo Semicubierta SC 12,5mmx1,20mt","price":24919.94,"url":"https://arematpuerto.com.ar/producto/placa-de-yeso-placo-semicubierta-sc-125mmx120mt/","category":["Placas"],"inStock":true,"pack":{"quantity":1.2,"unit":"m"},"unitPrice":{"value":20766.62,"per":"m"}},

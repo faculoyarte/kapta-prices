@@ -1,6 +1,6 @@
 {
   "store": {"sourceName":"ElEmporio","name":"El Emporio","city":"Santa Fe","url":"https://tienda.elemporiosrl.com.ar","platform":"tiendanube","pricesIncludeIva":true},
-  "fetchedAt": "2026-12-04T19:02:25Z",
+  "fetchedAt": "2026-12-09T07:51:21Z",
   "items": [
     {"id":"100889978","name":"LADRILLO COMÚN","price":365,"url":"https://tienda.elemporiosrl.com.ar/productos/ladrillo-comun/","category":["TRADICIONAL","LADRILLOS"],"inStock":true,"pack":null,"unitPrice":null},
     {"id":"100963271","name":"MEMBRANA MEGAFLEX ALUMINIO MGX 40 KG","price":82351.22,"url":"https://tienda.elemporiosrl.com.ar/productos/membrana-megaflex-aluminio-mgx-40-kg/","category":["IMPERMEABILIZACIÓN"],"inStock":true,"pack":{"quantity":40,"unit":"kg"},"unitPrice":{"value":2058.78,"per":"kg"}},
@@ -242,6 +242,7 @@
     {"id":"99429241","name":"ZOCALO PVC BARBIERI CLASSIC 80 MM X 3 ML","price":27771.71,"url":"https://tienda.elemporiosrl.com.ar/productos/zocalo-pvc-barbieri-classic/","category":["TERMINACIÓN","ZOCALOS Y PISOS"],"brand":"BARBIERI","inStock":true,"pack":null,"unitPrice":null},
     {"id":"99429244","name":"ZOCALO PVC MINIMAL 100 MM X 3 ML","price":33857.97,"url":"https://tienda.elemporiosrl.com.ar/productos/zocalo-pvc-minimal/","category":["TERMINACIÓN","ZOCALOS Y PISOS"],"brand":"BARBIERI","inStock":true,"pack":null,"unitPrice":null},
     {"id":"99429251","name":"OSB LP ESTRUCTURAL APA 9.5 MM 1,22X2,44","price":31930,"url":"https://tienda.elemporiosrl.com.ar/productos/osb-lp-apa-95/","category":["CONSTRUCCIÓN EN SECO","PLACAS"],"inStock":true,"pack":null,"unitPrice":null},
+    {"id":"99429252","name":"OSB LP ESTRUCTURAL APA 11,1 MM 1,22X2,44","price":37307,"url":"https://tienda.elemporiosrl.com.ar/productos/osb-lp-apa-111/","category":["CONSTRUCCIÓN EN SECO","PLACAS"],"inStock":true,"pack":null,"unitPrice":null},
     {"id":"99429253","name":"OSB LP ESTRUCTURAL APA 18,3 MM 1,22X2,44","price":61528,"url":"https://tienda.elemporiosrl.com.ar/productos/osb-lp-apa-183/","category":["CONSTRUCCIÓN EN SECO","PLACAS"],"inStock":true,"pack":null,"unitPrice":null}
   ]
 }
