@@ -18,42 +18,42 @@
     "name": "Aremat Puerto",
     "city": "Santa Fe",
     "count": 1326,
-    "fetchedAt": "2026-12-09T07:39:41Z"
+    "fetchedAt": "2026-12-12T03:12:02Z"
   },
   {
     "sourceName": "Bourlot",
     "name": "Bourlot",
     "city": "Gualeguaychú (sucursal Santa Fe)",
-    "count": 3807,
-    "fetchedAt": "2026-12-09T07:53:51Z"
+    "count": 3806,
+    "fetchedAt": "2026-12-12T03:26:06Z"
   },
   {
     "sourceName": "BrufauSanitarios",
     "name": "Brufau Sanitarios",
     "city": "Santa Fe",
-    "count": 2980,
-    "fetchedAt": "2026-12-09T07:52:24Z"
+    "count": 2983,
+    "fetchedAt": "2026-12-12T03:24:37Z"
   },
   {
     "sourceName": "ConstruirCorralon",
     "name": "Construir Corralón",
     "city": "Corrientes (por el teléfono)",
     "count": 2,
-    "fetchedAt": "2026-12-09T08:08:12Z"
+    "fetchedAt": "2026-12-12T03:40:33Z"
   },
   {
     "sourceName": "DistribuidoraSur",
     "name": "Distribuidora Sur",
     "city": "Alvear",
     "count": 266,
-    "fetchedAt": "2026-12-09T07:46:56Z"
+    "fetchedAt": "2026-12-12T03:19:15Z"
   },
   {
     "sourceName": "ElEmporio",
     "name": "El Emporio",
     "city": "Santa Fe",
-    "count": 242,
-    "fetchedAt": "2026-12-09T07:51:21Z"
+    "count": 241,
+    "fetchedAt": "2026-12-12T03:23:36Z"
   },
   {
     "sourceName": "Germat",
@@ -66,84 +66,84 @@
     "sourceName": "IngenieriaBoggio",
     "name": "Ingeniería Boggio",
     "city": "Rosario / Santa Fe / Rafaela",
-    "count": 27416,
-    "fetchedAt": "2026-12-09T07:53:42Z"
+    "count": 27360,
+    "fetchedAt": "2026-12-12T03:56:04Z"
   },
   {
     "sourceName": "Junelec",
     "name": "Junelec",
     "city": "Rosario",
-    "count": 2315,
-    "fetchedAt": "2026-12-09T07:40:53Z"
+    "count": 2345,
+    "fetchedAt": "2026-12-12T03:12:43Z"
   },
   {
     "sourceName": "LaAlianzaCorralon",
     "name": "La Alianza Corralón",
     "city": "Pigüé, Bs. As. (por el teléfono)",
-    "count": 193,
-    "fetchedAt": "2026-12-09T08:08:08Z"
+    "count": 194,
+    "fetchedAt": "2026-12-12T03:40:30Z"
   },
   {
     "sourceName": "LaEconomica",
     "name": "La Económica",
     "city": "Rosario",
-    "count": 357,
-    "fetchedAt": "2026-12-09T07:39:34Z"
+    "count": 355,
+    "fetchedAt": "2026-12-12T03:11:51Z"
   },
   {
     "sourceName": "LaYeseraRosarina",
     "name": "La Yesera Rosarina",
     "city": "Rosario",
     "count": 145,
-    "fetchedAt": "2026-12-09T07:42:32Z"
+    "fetchedAt": "2026-12-12T03:14:49Z"
   },
   {
     "sourceName": "MoroRevestimientos",
     "name": "Moro Revestimientos",
     "city": "Rosario",
     "count": 438,
-    "fetchedAt": "2026-12-09T07:39:29Z"
+    "fetchedAt": "2026-12-12T03:11:45Z"
   },
   {
     "sourceName": "Orlandi",
     "name": "Orlandi",
     "city": "Rosario",
     "count": 795,
-    "fetchedAt": "2026-12-09T07:40:32Z"
+    "fetchedAt": "2026-12-12T03:12:48Z"
   },
   {
     "sourceName": "PintureriasMM",
     "name": "Pinturerías MM",
     "city": "AMBA (por el teléfono)",
-    "count": 4217,
-    "fetchedAt": "2026-12-09T08:09:01Z"
+    "count": 4225,
+    "fetchedAt": "2026-12-12T03:41:22Z"
   },
   {
     "sourceName": "Roselec",
     "name": "Roselec",
     "city": "Rosario",
     "count": 44,
-    "fetchedAt": "2026-12-09T07:39:54Z"
+    "fetchedAt": "2026-12-12T03:12:12Z"
   },
   {
     "sourceName": "SantaFeMateriales",
     "name": "Santa Fe Materiales",
     "city": "Santa Fe",
     "count": 703,
-    "fetchedAt": "2026-12-09T08:04:37Z"
+    "fetchedAt": "2026-12-12T03:37:01Z"
   },
   {
     "sourceName": "SerraOnline",
     "name": "Serra Online",
     "city": "Rosario",
-    "count": 7292,
-    "fetchedAt": "2026-12-09T07:41:46Z"
+    "count": 7279,
+    "fetchedAt": "2026-12-12T03:14:28Z"
   },
   {
     "sourceName": "SurianiBedetti",
     "name": "Suriani Bedetti",
     "city": "Rosario",
     "count": 6376,
-    "fetchedAt": "2026-12-09T07:41:22Z"
+    "fetchedAt": "2026-12-12T03:13:53Z"
   }
 ]
