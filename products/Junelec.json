@@ -1,6 +1,6 @@
 {
   "store": {"sourceName":"Junelec","name":"Junelec","city":"Rosario","url":"https://junelec.com.ar","platform":"woocommerce","pricesIncludeIva":true},
-  "fetchedAt": "2026-12-12T03:12:43Z",
+  "fetchedAt": "2026-12-16T10:19:26Z",
   "items": [
     {"id":"10886","name":"Adaptador de Plug de Audio 3,5 mm a 6,5 mm (Conversión: 3.5mm a 6.5mm)","price":648.4,"url":"https://junelec.com.ar/producto/adaptador-de-plug-de-audio-35-mm-a-65-mm/?attribute_conversion=3.5mm+a+6.5mm","category":["Accesorios","Audio","Electricidad"],"inStock":true,"pack":null,"unitPrice":null},
     {"id":"10887","name":"Adaptador de Plug de Audio 3,5 mm a 6,5 mm (Conversión: 6.5mm a 3.5mm)","price":648.4,"url":"https://junelec.com.ar/producto/adaptador-de-plug-de-audio-35-mm-a-65-mm/?attribute_conversion=6.5mm+a+3.5mm","category":["Accesorios","Audio","Electricidad"],"inStock":true,"pack":null,"unitPrice":null},
