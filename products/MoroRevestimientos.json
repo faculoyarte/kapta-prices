@@ -1,6 +1,6 @@
 {
   "store": {"sourceName":"MoroRevestimientos","name":"Moro Revestimientos","city":"Rosario","url":"https://mororevestimientos.com","platform":"woocommerce","pricesIncludeIva":true},
-  "fetchedAt": "2026-12-16T10:18:26Z",
+  "fetchedAt": "2026-12-18T16:14:02Z",
   "items": [
     {"id":"2071","name":"MUEBLE WENGUE 50CM MDF C/MESADA TRAVERTINO MARMOL","price":550000,"url":"https://mororevestimientos.com/product/esquinero-de-vidrio/","category":["MUEBLES BAÑO/ VANITORYS","OFERTAS"],"inStock":true,"pack":null,"unitPrice":null},
     {"id":"2072","name":"DESNIVEL EN ZETA ACERO PARA PISOS ATRIM","price":32000,"url":"https://mororevestimientos.com/product/desnivel-en-zeta-acero-para-pisos-atrim/","category":["PERFILES Y ZOCALOS"],"inStock":true,"pack":null,"unitPrice":null},
@@ -96,7 +96,7 @@
     {"id":"2174","name":"BACHA COUNTRY COCINA O ANTEBANO FERRUM 60X40X20 LFCF","price":650000,"url":"https://mororevestimientos.com/product/malla-blanca-revestimiento-10x10-x-mt2/","category":["BACHAS COCINA","BACHAS Y TAZONES"],"inStock":true,"pack":null,"unitPrice":null},
     {"id":"2175","name":"JGO 3 PIEZAS SANITARIOS DIONISIO PLINGLES","price":885000,"url":"https://mororevestimientos.com/product/barrales-seguridad-blancos-y-acero-varias-medidas-acceco/","category":["SANITARIOS"],"inStock":true,"pack":null,"unitPrice":null},
     {"id":"2176","name":"MADERA LENGA GRIS 31X53 PISO","price":12000,"url":"https://mororevestimientos.com/product/madera-lenga-gris-31x53-piso/","category":["CERAMICOS PISOS","OFERTAS"],"inStock":true,"pack":null,"unitPrice":null},
-    {"id":"2177","name":"CALINGASCA 33X33 SCOP 1RA CALIDAD","price":10000,"url":"https://mororevestimientos.com/product/calingasca-33x33-scop-1ra-calidad/","category":["CERAMICOS EXTERIORES","CERAMICOS PISOS"],"inStock":true,"pack":null,"unitPrice":null},
+    {"id":"2177","name":"CALINGASCA 33X33 SCOP 1RA CALIDAD","price":10900,"url":"https://mororevestimientos.com/product/calingasca-33x33-scop-1ra-calidad/","category":["CERAMICOS EXTERIORES","CERAMICOS PISOS"],"inStock":true,"pack":null,"unitPrice":null},
     {"id":"2178","name":"LADRILLO VIDRIO SATINADO 20X20","price":29000,"url":"https://mororevestimientos.com/product/ciment-gris-40x40-cortines/","category":["VARIOS"],"inStock":true,"pack":null,"unitPrice":null},
     {"id":"2179","name":"JGO MARINA INODORO+DEPOSITO+BIDET FERRUM C/TAPA","price":2220000,"url":"https://mororevestimientos.com/product/marmol-azul-40x40-cortines/","category":["SANITARIOS"],"inStock":true,"pack":null,"unitPrice":null},
     {"id":"2180","name":"BALDOZONES CEMENTO 50X50 POR UNIDAD","price":12000,"url":"https://mororevestimientos.com/product/mueble-colgar-60cm-laqueado-c-mesada/","category":["CERAMICOS EXTERIORES"],"inStock":true,"pack":null,"unitPrice":null},
@@ -131,7 +131,6 @@
     {"id":"2214","name":"PISOS SPC CLIP 15X1.22 DE 4MM","price":35000,"url":"https://mororevestimientos.com/product/athenea-porfido-40x40-antideslizante/","category":["PLACAS PVC - REVESTIMIENTOS Y PISOS SPC"],"inStock":true,"pack":null,"unitPrice":null},
     {"id":"2215","name":"PORCELLANATO NEGRO PULIDO 60X60","price":42000,"url":"https://mororevestimientos.com/product/porcellanato-negro-pulido-60x60/","category":["PORCELLANATOS"],"inStock":true,"pack":null,"unitPrice":null},
     {"id":"2216","name":"LISTON GREGAR 6X24 PARA FRENTE EXTERIOR (57 unidades)","price":30000,"url":"https://mororevestimientos.com/product/tapa-asiento-andiana-o-florencia-cierre-suave-ferrum/","category":["CERAMICOS EXTERIORES","CERAMICOS PARED","OFERTAS"],"inStock":true,"pack":null,"unitPrice":null},
-    {"id":"2218","name":"QUADRAT DECORADO 45X45 PISO/PARED","price":11900,"url":"https://mororevestimientos.com/product/quadrat-decorado-45x45-piso-pared/","category":["CERAMICOS EXTERIORES","CERAMICOS PISOS"],"inStock":true,"pack":null,"unitPrice":null},
     {"id":"2219","name":"ESPEJO LED REDONDO 80 DIAMETRO C/reloj y desempañador","price":290000,"url":"https://mororevestimientos.com/product/urba-porcellanato-58x58-rectificado-y-guarda/","category":["ESPEJOS Y BOTIQUINES"],"inStock":true,"pack":null,"unitPrice":null},
     {"id":"2220","name":"CALACATA BIANCO CARRARA 60X60 RECTIFICADO","price":28900,"url":"https://mororevestimientos.com/product/calacata-bianco-carrara-58x58-rectificado/","category":["PORCELLANATOS"],"inStock":true,"pack":null,"unitPrice":null},
     {"id":"2222","name":"ZOCALO BLANCO POLIPROPILENO 50/70/80/100MM/120MM","price":13500,"url":"https://mororevestimientos.com/product/zocalo-blanco-polipropileno-50-70-80-100mm-120mm/","category":["PERFILES Y ZOCALOS"],"inStock":true,"pack":null,"unitPrice":null},
