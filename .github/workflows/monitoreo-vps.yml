@@ -1,0 +1,107 @@
+# Chequeo externo de la VPS de Supabase de Kapta (db.kaptaestudio.com.ar).
+# Corre cada 5 minutos desde los servidores de GitHub (fuera de la VPS) y avisa por
+# Telegram solo cuando cambia el estado: un mensaje al caer y uno al recuperarse.
+# El último estado avisado se guarda en la caché de Actions (solo cuando cambia).
+#
+# Secretos del repo: TELEGRAM_BOT_TOKEN y TELEGRAM_CHAT_ID.
+# Prueba manual: Actions → "Monitoreo VPS Supabase" → Run workflow → simular_caida = true
+# (manda el aviso de caída; la próxima corrida programada manda la recuperación).
+#
+# Ojo: GitHub puede atrasar o saltear corridas programadas cuando hay mucha carga,
+# así que el aviso puede tardar más de 5 minutos.
+name: Monitoreo VPS Supabase
+
+on:
+  schedule:
+    - cron: '*/5 * * * *'
+  workflow_dispatch:
+    inputs:
+      simular_caida:
+        description: 'Simular una caída para probar el aviso'
+        type: boolean
+        default: false
+
+concurrency:
+  group: monitoreo-vps
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+
+jobs:
+  chequeo:
+    runs-on: ubuntu-latest
+    timeout-minutes: 4
+    steps:
+      - name: Traer el estado anterior
+        uses: actions/cache/restore@v4
+        with:
+          path: estado
+          key: monitoreo-vps-${{ github.run_id }}
+          restore-keys: monitoreo-vps-
+
+      - name: Chequear y avisar si cambió
+        id: chequeo
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          SIMULAR: ${{ inputs.simular_caida && 'si' || 'no' }}
+        run: |
+          set -uo pipefail
+          base=https://db.kaptaestudio.com.ar
+          # Auth (sin clave) y Storage: si cualquiera de los dos no da 200, está caído.
+          urls="$base/auth/v1/.well-known/jwks.json $base/storage/v1/status"
+          mkdir -p estado
+          previo=$(cat estado/estado 2>/dev/null || echo ok)
+          desde=$(cat estado/desde 2>/dev/null || date -u +%s)
+
+          problema=""
+          for _ in 1 2 3; do
+            problema=""
+            for u in $urls; do
+              codigo=$(curl -s -o /dev/null -m 15 -w '%{http_code}' "$u" || true)
+              [ "$codigo" = 200 ] || problema="$problema ${u#"$base"} → ${codigo:-sin respuesta};"
+            done
+            [ -z "$problema" ] && break
+            sleep 20
+          done
+          if [ "$SIMULAR" = si ]; then problema=" [PRUEBA] caída simulada desde workflow_dispatch;"; fi
+
+          if [ -n "$problema" ]; then ahora=falla; else ahora=ok; fi
+          echo "Estado anterior: $previo · ahora: $ahora ${problema}"
+
+          avisar() {
+            local codigo
+            codigo=$(curl -sS -m 20 --retry 3 -o /dev/null -w '%{http_code}' \
+              "https://api.telegram.org/bot${TELEGRAM_BOT_TOKEN}/sendMessage" \
+              --data-urlencode "chat_id=${TELEGRAM_CHAT_ID}" \
+              --data-urlencode "text=$1" || true)
+            echo "Telegram respondió $codigo"
+            [ "$codigo" = 200 ]
+          }
+
+          if [ "$ahora" != "$previo" ]; then
+            if [ "$ahora" = falla ]; then
+              msg="🔴 Chequeo externo (GitHub): $base no responde bien.${problema}"
+              nuevo_desde=$(date -u +%s)
+            else
+              min=$(( ($(date -u +%s) - desde) / 60 ))
+              msg="✅ Chequeo externo (GitHub): $base responde de nuevo (caído unos $min min)."
+              nuevo_desde=$(date -u +%s)
+            fi
+            if avisar "$msg"; then
+              echo "$ahora" > estado/estado
+              echo "$nuevo_desde" > estado/desde
+              echo "cambio=si" >> "$GITHUB_OUTPUT"
+            else
+              echo "No se pudo avisar; se reintenta en la próxima corrida."
+            fi
+          fi
+
+      # Solo se guarda cuando cambió: la caché más reciente es siempre el último estado avisado.
+      - name: Guardar el estado
+        if: steps.chequeo.outputs.cambio == 'si'
+        uses: actions/cache/save@v4
+        with:
+          path: estado
+          key: monitoreo-vps-${{ github.run_id }}
