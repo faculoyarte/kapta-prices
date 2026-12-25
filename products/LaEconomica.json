@@ -1,6 +1,6 @@
 {
   "store": {"sourceName":"LaEconomica","name":"La Económica","city":"Rosario","url":"https://laeconomica.com.ar","platform":"woocommerce","pricesIncludeIva":true},
-  "fetchedAt": "2026-12-23T03:17:33Z",
+  "fetchedAt": "2026-12-25T17:15:16Z",
   "items": [
     {"id":"1005","name":"Vigueta 1,00 m","price":3903.47,"url":"https://laeconomica.com.ar/tienda/materiales-de-construccion/viguetas/viga-1-00-mt/","category":["Viguetas"],"inStock":true,"pack":{"quantity":1,"unit":"m"},"unitPrice":{"value":3903.47,"per":"m"}},
     {"id":"1007","name":"Vigueta 1,20 m","price":4713.66,"url":"https://laeconomica.com.ar/tienda/materiales-de-construccion/viguetas/viga-1-20-mt/","category":["Viguetas"],"inStock":true,"pack":{"quantity":1.2,"unit":"m"},"unitPrice":{"value":3928.05,"per":"m"}},
@@ -90,8 +90,8 @@
     {"id":"2476","name":"Pala Ancha ECO","price":11544.29,"url":"https://laeconomica.com.ar/tienda/ferreteria/herramientas-manuales/palas/pala-ancha-eco/","category":["Ferretería","Herramientas Manuales","Palas"],"inStock":true,"pack":null,"unitPrice":null},
     {"id":"2481","name":"Balde Albañil","price":3953.03,"url":"https://laeconomica.com.ar/tienda/ferreteria/herramientas-manuales/construccion/balde-albanil/","category":["Construccion","Ferretería","Herramientas Manuales"],"inStock":true,"pack":null,"unitPrice":null},
     {"id":"2482","name":"Fratacho Plastico 30cm","price":3718.45,"url":"https://laeconomica.com.ar/tienda/ferreteria/herramientas-manuales/construccion/fratacho-plastico-30cm/","category":["Construccion","Ferretería","Herramientas Manuales"],"inStock":true,"pack":null,"unitPrice":null},
+    {"id":"2483","name":"Filtro 20cm","price":2584.9,"url":"https://laeconomica.com.ar/tienda/ferreteria/herramientas-manuales/construccion/filtro-20cm/","category":["Construccion","Ferretería","Herramientas Manuales"],"inStock":true,"pack":null,"unitPrice":null},
     {"id":"2486","name":"Espuma 5mm con Aluminio x 20 mt2","price":35162.01,"url":"https://laeconomica.com.ar/tienda/materiales-de-construccion/aislantes/espuma-5mm-con-aluminio-x-20-mt2/","category":["Aislantes","Materiales de construcción"],"inStock":true,"pack":{"quantity":20,"unit":"m2"},"unitPrice":{"value":1758.1,"per":"m2"}},
-    {"id":"2488","name":"Espuma 10mm con Doble Aluminio x 20 mt2","price":94694.84,"url":"https://laeconomica.com.ar/tienda/materiales-de-construccion/aislantes/espuma-10mm-con-doble-aluminio-x-20-mt2/","category":["Aislantes","Materiales de construcción"],"inStock":true,"pack":{"quantity":20,"unit":"m2"},"unitPrice":{"value":4734.74,"per":"m2"}},
     {"id":"2533","name":"Bolsón de arena chico","price":22062.49,"url":"https://laeconomica.com.ar/tienda/materiales-de-construccion/arenas/bolson-de-arena-chico/","category":["Arenas"],"inStock":true,"pack":null,"unitPrice":null},
     {"id":"2534","name":"Bolsón de piedra chico","price":64805.97,"url":"https://laeconomica.com.ar/tienda/materiales-de-construccion/piedras/bolson-piedra-granitica-chico/","category":["Piedras"],"inStock":true,"pack":null,"unitPrice":null},
     {"id":"2537","name":"Clavo Punta Paris 2 1/2″x 1 Kilo","price":7011.79,"url":"https://laeconomica.com.ar/tienda/ferreteria/fijaciones/clavos/clavos-punta-paris-2-1-2-1-kg/","category":["Clavos","Ferretería","Fijaciones"],"inStock":true,"pack":{"quantity":1,"unit":"kg"},"unitPrice":{"value":7011.79,"per":"kg"}},
