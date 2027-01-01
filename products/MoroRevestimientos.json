@@ -1,6 +1,6 @@
 {
   "store": {"sourceName":"MoroRevestimientos","name":"Moro Revestimientos","city":"Rosario","url":"https://mororevestimientos.com","platform":"woocommerce","pricesIncludeIva":true},
-  "fetchedAt": "2026-12-30T03:27:11Z",
+  "fetchedAt": "2027-01-01T18:07:41Z",
   "items": [
     {"id":"2071","name":"MUEBLE WENGUE 50CM MDF C/MESADA TRAVERTINO MARMOL","price":550000,"url":"https://mororevestimientos.com/product/esquinero-de-vidrio/","category":["MUEBLES BAÑO/ VANITORYS","OFERTAS"],"inStock":true,"pack":null,"unitPrice":null},
     {"id":"2072","name":"DESNIVEL EN ZETA ACERO PARA PISOS ATRIM","price":32000,"url":"https://mororevestimientos.com/product/desnivel-en-zeta-acero-para-pisos-atrim/","category":["PERFILES Y ZOCALOS"],"inStock":true,"pack":null,"unitPrice":null},
@@ -322,7 +322,7 @@
     {"id":"2997","name":"CERAMICA SAN LORENZO ARDESIA TERRA ALTO TRANSITO 45×45","price":12500,"url":"https://mororevestimientos.com/product/carrara-betas-doradas-62x62-porcellanicos-pulidos/","category":["CERAMICOS EXTERIORES","CERAMICOS PISOS"],"inStock":true,"pack":null,"unitPrice":null},
     {"id":"2998","name":"MEDITERRANI BASE 45X45 SAN LORENZO","price":11900,"url":"https://mororevestimientos.com/product/mediterrani-base-45x45-san-lorenzo/","category":["CERAMICOS PARED"],"inStock":true,"pack":null,"unitPrice":null},
     {"id":"2999","name":"CERAMICO OFERTA LOZA 35X35 LOURDES","price":7900,"url":"https://mororevestimientos.com/product/porcellanato-mendoza-62x62-pulido-negro-c-betas/","category":["CERAMICOS PISOS","OFERTAS","OUTLET"],"inStock":true,"pack":null,"unitPrice":null},
-    {"id":"3006","name":"MUEBLE 45X40 C/MESADA VIDRIO NEGRO O BLANCA","price":280000,"url":"https://mororevestimientos.com/product/laja-san-luis-antideslizante-40x40-cortines/","category":["MUEBLES BAÑO/ VANITORYS","OFERTAS","OUTLET"],"inStock":true,"pack":null,"unitPrice":null},
+    {"id":"3006","name":"MUEBLE 90X47 C/MESADA MARMO TRAVERTINO","price":650000,"url":"https://mororevestimientos.com/product/laja-san-luis-antideslizante-40x40-cortines/","category":["MUEBLES BAÑO/ VANITORYS","OFERTAS","OUTLET"],"inStock":true,"pack":null,"unitPrice":null},
     {"id":"3007","name":"MESADA MARMOL GRIS MARA 1.40X0.60 PRECIO SIN BACHA","price":320000,"url":"https://mororevestimientos.com/product/mesada-marmol-gris-mara-1-40x0-60-bacha-doble-jonhson/","category":["MARMOLES / MESADAS ACERO"],"inStock":true,"pack":null,"unitPrice":null},
     {"id":"3008","name":"DESAGUE LINEAL ATRIM 45 Y 60 ABS","price":55000,"url":"https://mororevestimientos.com/product/lavatorio-pared-soul-hydros-ultima-unidad/","category":["ACCESORIOS DE BAÑO","GRIFERIAS DE BAÑO"],"inStock":true,"pack":null,"unitPrice":null},
     {"id":"3009","name":"GRIFERIA DE PIE PARA TINA DE BAÑO BLACK IMPORTADA","price":525000,"url":"https://mororevestimientos.com/product/azulejos-colores-15x15-consulte-tonos-disponibles/","category":["GRIFERIAS DE BAÑO"],"inStock":true,"pack":null,"unitPrice":null},

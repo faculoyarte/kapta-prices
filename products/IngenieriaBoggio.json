@@ -1,6 +1,6 @@
 {
   "store": {"sourceName":"IngenieriaBoggio","name":"Ingeniería Boggio","city":"Rosario / Santa Fe / Rafaela","url":"https://www.ingenieriaboggio.com.ar/shop","platform":"odoo","pricesIncludeIva":true},
-  "fetchedAt": "2026-12-30T04:10:39Z",
+  "fetchedAt": "2027-01-01T18:43:46Z",
   "items": [
     {"id":"177575","name":"CDT10012 CAJA DE PASO ALUM EXT 10X10 1/2\" RGAS 4 AGUJ","price":18524.41,"url":"https://www.ingenieriaboggio.com.ar/shop/117612-cdt10012-caja-de-paso-alum-ext-10x10-1-2-rgas-4-aguj-177575?page=22","category":[],"brand":"MICRO CONTROL","pack":null,"unitPrice":null},
     {"id":"177576","name":"CDT10034 CAJA DE PASO ALUM EXT 10X10 3/4\" RGAS 4 AGUJ","price":18524.41,"url":"https://www.ingenieriaboggio.com.ar/shop/117613-cdt10034-caja-de-paso-alum-ext-10x10-3-4-rgas-4-aguj-177576?page=12","category":[],"brand":"MICRO CONTROL","pack":null,"unitPrice":null},
